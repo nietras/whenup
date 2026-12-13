@@ -4,6 +4,8 @@
 takes to open. It doesn't launch, profile, or terminate the processes hosting
 that UI.
 
+![A cheerful cursor timing a pop-up: when up?](whenup.png)
+
 For profiling Windows application startup, see [wassup](https://github.com/nietras/wassup).
 
 ## Usage
